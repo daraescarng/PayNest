@@ -1,100 +1,70 @@
-# 🏠 PayNest
+<p align="center"><img src="logo.png" width="96" alt="PayNest logo"></p>
 
-### Shared bills. Simplified payments.
+# PayNest
 
-PayNest is a web and Android application designed to simplify rent collection, shared bills, utility payments, and tenant management.
+**Shared bills. Simplified payments.**
 
-## 🌐 Live Demo
+A web and Android application for landlords, boarding house operators and tenants to organize rent, utilities and payment records.
 
-[Launch PayNest](https://shiftsync-65942.web.app)
+[Live demo](https://shiftsync-65942.web.app) · [Host guide](documentation/host-guide.md) · [Tenant guide](documentation/tenant-guide.md)
 
-## 📖 Project Overview
+## Web application
 
-PayNest helps landlords, boarding house operators, and tenants manage rental payments through a centralized digital platform.
+![Dashboard](screenshots/web/dashboard-light.jpg)
 
-The application replaces manual payment tracking with an organized system for billing, payment submissions, reminders, and payment verification.
+<details><summary>Dark mode and groups</summary>
 
-## ✨ Key Features
+![Dark mode](screenshots/web/dashboard-dark.jpg)
+![Groups](screenshots/web/groups.jpg)
 
-### Host / Landlord
-- Create and manage rental groups
-- Invite tenants using invitation codes
-- Create rent and utility bills
-- Set monthly or twice-monthly payment schedules
-- Configure GCash, bank transfer, and cash payment options
-- Review and verify payment submissions
-- Send payment reminders
-- Monitor outstanding balances
-- Manage group members
+</details>
 
-### Tenant / Member
-- Join rental groups
-- View assigned bills and due dates
-- Access payment instructions and QR codes
-- Submit proof of payment
-- Track payment verification status
-- Receive payment reminders
-- View payment history
+## Android application
 
-### General Features
-- Email authentication and verification
-- Password recovery
-- Cloud-based data management
-- Responsive web interface
-- Android application
-- Progressive Web App (PWA)
-- Light, dark, and system themes
-- Customizable user profiles
+<p align="center"><img src="screenshots/android/login-light.jpg" width="29%" alt="Login"> <img src="screenshots/android/dashboard.jpg" width="29%" alt="Dashboard"> <img src="screenshots/android/groups.jpg" width="29%" alt="Groups"></p>
 
-## 🛠️ Technology Stack
+<p align="center"><img src="screenshots/android/login-dark.jpg" width="29%" alt="Dark login"> <img src="screenshots/android/rent-billing.jpg" width="29%" alt="Rent billing"> <img src="screenshots/android/appearance.jpg" width="29%" alt="Appearance"></p>
 
-| Category | Technology |
+## Features
+
+| Host / landlord | Member / tenant |
 | --- | --- |
-| Frontend | HTML5, CSS3, JavaScript |
-| Authentication | Firebase Authentication |
-| Database | Cloud Firestore |
-| Hosting | Firebase Hosting |
-| Backend | Cloudflare Workers |
-| Mobile Development | Capacitor |
-| Notifications | Firebase Cloud Messaging |
-| Development Tools | VS Code, Android Studio, GitHub |
+| Create rental groups and invite tenants | Join groups with invitation codes |
+| Create rent and utility bills | View assigned bills and balances |
+| Monthly or twice-monthly rent schedules | View payment instructions |
+| Configure GCash, bank and cash options | Submit payment records and proof |
+| Review payment submissions | Track payment status and reminders |
+| Send payment reminders | Manage personal notifications |
 
-## 📱 Supported Platforms
+PayNest records and verifies payments; it does not directly transfer money.
 
-- Desktop Web
-- Mobile Web
-- Progressive Web App
-- Android APK
+## Technology stack
 
-## 📸 Application Screenshots
+- HTML, CSS and JavaScript
+- Firebase Authentication, Cloud Firestore and Firebase Hosting
+- Cloudflare Workers and D1
+- Capacitor and Firebase Cloud Messaging
+- Progressive Web App (PWA)
 
-Web and Android screenshots will be added to this section.
+## User documentation
 
-## 📚 User Documentation
+- [Host / landlord walkthrough](documentation/host-guide.md)
+- [Member / tenant walkthrough](documentation/tenant-guide.md)
+- [Web screenshots](screenshots/web/)
+- [Android screenshots](screenshots/android/)
 
-Host and tenant walkthroughs will be added to this repository.
+## Access
 
-## 🚀 Future Development
+Open the live demo in a web browser. An Android APK has been built for development testing; no APK is distributed through this repository.
 
-- Subscription-based monetization
-- Online payment gateway integration
-- Advanced financial reports
-- Expanded property management features
-- Google Play Store distribution
+## Project status
 
-## 👩‍💻 Developer
+Pre-revenue project. Potential future work includes subscription plans, payment gateway integration and expanded reporting.
 
-**Dara San E. Arong**
+## Developer
 
-Software Developer | Web & Mobile Application Development
+**Dara San E. Arong** · [GitHub](https://github.com/daraescarng)
 
-[GitHub Profile](https://github.com/daraescarng)
-
-## 🔒 Source Code
-
-This repository serves as a public project showcase.
-The application source code is maintained privately.
-
----
+This repository is a public portfolio showcase. Application source code is maintained privately. Screenshots contain illustrative data and selected fields are masked for privacy.
 
 © 2026 PayNest. All rights reserved.
